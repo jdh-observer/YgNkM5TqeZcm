@@ -6,7 +6,7 @@ jupyter:
       extension: .md
       format_name: markdown
       format_version: '1.3'
-      jupytext_version: 1.19.7
+      jupytext_version: 1.19.8
   kernelspec:
     display_name: Python (migrate_otto)
     language: python
